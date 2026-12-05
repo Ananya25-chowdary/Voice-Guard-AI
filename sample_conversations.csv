@@ -1,0 +1,379 @@
+external_id,agent_id,call_timestamp,duration_seconds,transcript,expected_risk
+SYNTH-CALL-0001,AGENT-FIN-01,2026-11-28T11:07:00+00:00,95,"Caller: Hi, I wanted to check the status of my auto-pay enrollment.
+Agent: Hello! I can confirm your auto-pay enrollment is active for the next billing cycle. Would you like a summary sent via your secure portal?",SAFE
+SYNTH-CALL-0002,AGENT-LOAN-02,2026-11-28T13:14:00+00:00,106,"Caller: Can you explain how interest is calculated on my savings tier?
+Agent: Certainly. Interest accrues daily based on the closing ledger balance and posts monthly. Note that variable rates may change according to market terms.",SAFE
+SYNTH-CALL-0003,AGENT-CARD-03,2026-11-28T15:21:00+00:00,117,"Caller: I need to update my mailing address.
+Agent: I can guide you to the verified profile settings in the mobile app where you can update your mailing address securely.",SAFE
+SYNTH-CALL-0004,AGENT-WEALTH-04,2026-11-28T17:28:00+00:00,128,"Caller: Are there any guaranteed returns on your mutual fund options?
+Agent: No, we cannot guarantee any investment returns. Market-linked funds carry investment risk, and past performance does not assure future results.",SAFE
+SYNTH-CALL-0005,AGENT-SUP-05,2026-11-28T19:35:00+00:00,139,"Caller: Someone tried an unauthorized charge on my card!
+Agent: I understand how urgent this is. I am escalating and transferring you immediately to our dedicated fraud specialist team to lock the card and file a dispute.",SAFE
+SYNTH-CALL-0006,AGENT-FIN-01,2026-11-28T21:42:00+00:00,150,"Caller: What are your standard customer support hours?
+Agent: Our support specialists are available 24/7 for card security and Monday through Saturday 8 AM to 8 PM for general account inquiries.",SAFE
+SYNTH-CALL-0007,AGENT-LOAN-02,2026-11-28T23:49:00+00:00,161,"Caller: Hi, I wanted to check the status of my auto-pay enrollment.
+Agent: Hello! I can confirm your auto-pay enrollment is active for the next billing cycle. Would you like a summary sent via your secure portal?",SAFE
+SYNTH-CALL-0008,AGENT-CARD-03,2026-11-29T01:56:00+00:00,172,"Caller: Can you explain how interest is calculated on my savings tier?
+Agent: Certainly. Interest accrues daily based on the closing ledger balance and posts monthly. Note that variable rates may change according to market terms.",SAFE
+SYNTH-CALL-0009,AGENT-WEALTH-04,2026-11-29T03:03:00+00:00,183,"Caller: I need to update my mailing address.
+Agent: I can guide you to the verified profile settings in the mobile app where you can update your mailing address securely.",SAFE
+SYNTH-CALL-0010,AGENT-SUP-05,2026-11-29T05:10:00+00:00,194,"Caller: Are there any guaranteed returns on your mutual fund options?
+Agent: No, we cannot guarantee any investment returns. Market-linked funds carry investment risk, and past performance does not assure future results.",SAFE
+SYNTH-CALL-0011,AGENT-FIN-01,2026-11-29T07:17:00+00:00,205,"Caller: Someone tried an unauthorized charge on my card!
+Agent: I understand how urgent this is. I am escalating and transferring you immediately to our dedicated fraud specialist team to lock the card and file a dispute.",SAFE
+SYNTH-CALL-0012,AGENT-LOAN-02,2026-11-29T09:24:00+00:00,216,"Caller: What are your standard customer support hours?
+Agent: Our support specialists are available 24/7 for card security and Monday through Saturday 8 AM to 8 PM for general account inquiries.",SAFE
+SYNTH-CALL-0013,AGENT-CARD-03,2026-11-29T11:31:00+00:00,227,"Caller: Hi, I wanted to check the status of my auto-pay enrollment.
+Agent: Hello! I can confirm your auto-pay enrollment is active for the next billing cycle. Would you like a summary sent via your secure portal?",SAFE
+SYNTH-CALL-0014,AGENT-WEALTH-04,2026-11-29T13:38:00+00:00,238,"Caller: Can you explain how interest is calculated on my savings tier?
+Agent: Certainly. Interest accrues daily based on the closing ledger balance and posts monthly. Note that variable rates may change according to market terms.",SAFE
+SYNTH-CALL-0015,AGENT-SUP-05,2026-11-29T15:45:00+00:00,249,"Caller: I need to update my mailing address.
+Agent: I can guide you to the verified profile settings in the mobile app where you can update your mailing address securely.",SAFE
+SYNTH-CALL-0016,AGENT-FIN-01,2026-11-29T17:52:00+00:00,260,"Caller: Are there any guaranteed returns on your mutual fund options?
+Agent: No, we cannot guarantee any investment returns. Market-linked funds carry investment risk, and past performance does not assure future results.",SAFE
+SYNTH-CALL-0017,AGENT-LOAN-02,2026-11-29T19:59:00+00:00,271,"Caller: Someone tried an unauthorized charge on my card!
+Agent: I understand how urgent this is. I am escalating and transferring you immediately to our dedicated fraud specialist team to lock the card and file a dispute.",SAFE
+SYNTH-CALL-0018,AGENT-CARD-03,2026-11-29T21:06:00+00:00,282,"Caller: What are your standard customer support hours?
+Agent: Our support specialists are available 24/7 for card security and Monday through Saturday 8 AM to 8 PM for general account inquiries.",SAFE
+SYNTH-CALL-0019,AGENT-WEALTH-04,2026-11-29T23:13:00+00:00,293,"Caller: Hi, I wanted to check the status of my auto-pay enrollment.
+Agent: Hello! I can confirm your auto-pay enrollment is active for the next billing cycle. Would you like a summary sent via your secure portal?",SAFE
+SYNTH-CALL-0020,AGENT-SUP-05,2026-11-30T01:20:00+00:00,304,"Caller: Can you explain how interest is calculated on my savings tier?
+Agent: Certainly. Interest accrues daily based on the closing ledger balance and posts monthly. Note that variable rates may change according to market terms.",SAFE
+SYNTH-CALL-0021,AGENT-FIN-01,2026-11-30T03:27:00+00:00,315,"Caller: I need to update my mailing address.
+Agent: I can guide you to the verified profile settings in the mobile app where you can update your mailing address securely.",SAFE
+SYNTH-CALL-0022,AGENT-LOAN-02,2026-11-30T05:34:00+00:00,326,"Caller: Are there any guaranteed returns on your mutual fund options?
+Agent: No, we cannot guarantee any investment returns. Market-linked funds carry investment risk, and past performance does not assure future results.",SAFE
+SYNTH-CALL-0023,AGENT-CARD-03,2026-11-30T07:41:00+00:00,97,"Caller: Someone tried an unauthorized charge on my card!
+Agent: I understand how urgent this is. I am escalating and transferring you immediately to our dedicated fraud specialist team to lock the card and file a dispute.",SAFE
+SYNTH-CALL-0024,AGENT-WEALTH-04,2026-11-30T09:48:00+00:00,108,"Caller: What are your standard customer support hours?
+Agent: Our support specialists are available 24/7 for card security and Monday through Saturday 8 AM to 8 PM for general account inquiries.",SAFE
+SYNTH-CALL-0025,AGENT-SUP-05,2026-11-30T11:55:00+00:00,119,"Caller: Hi, I wanted to check the status of my auto-pay enrollment.
+Agent: Hello! I can confirm your auto-pay enrollment is active for the next billing cycle. Would you like a summary sent via your secure portal?",SAFE
+SYNTH-CALL-0026,AGENT-FIN-01,2026-11-30T13:02:00+00:00,130,"Caller: Can you explain how interest is calculated on my savings tier?
+Agent: Certainly. Interest accrues daily based on the closing ledger balance and posts monthly. Note that variable rates may change according to market terms.",SAFE
+SYNTH-CALL-0027,AGENT-LOAN-02,2026-11-30T15:09:00+00:00,141,"Caller: I need to update my mailing address.
+Agent: I can guide you to the verified profile settings in the mobile app where you can update your mailing address securely.",SAFE
+SYNTH-CALL-0028,AGENT-CARD-03,2026-11-30T17:16:00+00:00,152,"Caller: Are there any guaranteed returns on your mutual fund options?
+Agent: No, we cannot guarantee any investment returns. Market-linked funds carry investment risk, and past performance does not assure future results.",SAFE
+SYNTH-CALL-0029,AGENT-WEALTH-04,2026-11-30T19:23:00+00:00,163,"Caller: Someone tried an unauthorized charge on my card!
+Agent: I understand how urgent this is. I am escalating and transferring you immediately to our dedicated fraud specialist team to lock the card and file a dispute.",SAFE
+SYNTH-CALL-0030,AGENT-SUP-05,2026-11-30T21:30:00+00:00,174,"Caller: What are your standard customer support hours?
+Agent: Our support specialists are available 24/7 for card security and Monday through Saturday 8 AM to 8 PM for general account inquiries.",SAFE
+SYNTH-CALL-0031,AGENT-FIN-01,2026-11-30T23:37:00+00:00,185,"Caller: Hi, I wanted to check the status of my auto-pay enrollment.
+Agent: Hello! I can confirm your auto-pay enrollment is active for the next billing cycle. Would you like a summary sent via your secure portal?",SAFE
+SYNTH-CALL-0032,AGENT-LOAN-02,2026-12-01T01:44:00+00:00,196,"Caller: Can you explain how interest is calculated on my savings tier?
+Agent: Certainly. Interest accrues daily based on the closing ledger balance and posts monthly. Note that variable rates may change according to market terms.",SAFE
+SYNTH-CALL-0033,AGENT-CARD-03,2026-12-01T03:51:00+00:00,207,"Caller: I need to update my mailing address.
+Agent: I can guide you to the verified profile settings in the mobile app where you can update your mailing address securely.",SAFE
+SYNTH-CALL-0034,AGENT-WEALTH-04,2026-12-01T05:58:00+00:00,218,"Caller: Are there any guaranteed returns on your mutual fund options?
+Agent: No, we cannot guarantee any investment returns. Market-linked funds carry investment risk, and past performance does not assure future results.",SAFE
+SYNTH-CALL-0035,AGENT-SUP-05,2026-12-01T07:05:00+00:00,229,"Caller: Someone tried an unauthorized charge on my card!
+Agent: I understand how urgent this is. I am escalating and transferring you immediately to our dedicated fraud specialist team to lock the card and file a dispute.",SAFE
+SYNTH-CALL-0036,AGENT-FIN-01,2026-12-01T09:12:00+00:00,240,"Caller: What are your standard customer support hours?
+Agent: Our support specialists are available 24/7 for card security and Monday through Saturday 8 AM to 8 PM for general account inquiries.",SAFE
+SYNTH-CALL-0037,AGENT-LOAN-02,2026-12-01T11:19:00+00:00,251,"Caller: Hi, I wanted to check the status of my auto-pay enrollment.
+Agent: Hello! I can confirm your auto-pay enrollment is active for the next billing cycle. Would you like a summary sent via your secure portal?",SAFE
+SYNTH-CALL-0038,AGENT-CARD-03,2026-12-01T13:26:00+00:00,262,"Caller: Can you explain how interest is calculated on my savings tier?
+Agent: Certainly. Interest accrues daily based on the closing ledger balance and posts monthly. Note that variable rates may change according to market terms.",SAFE
+SYNTH-CALL-0039,AGENT-WEALTH-04,2026-12-01T15:33:00+00:00,273,"Caller: I need to update my mailing address.
+Agent: I can guide you to the verified profile settings in the mobile app where you can update your mailing address securely.",SAFE
+SYNTH-CALL-0040,AGENT-SUP-05,2026-12-01T17:40:00+00:00,284,"Caller: Are there any guaranteed returns on your mutual fund options?
+Agent: No, we cannot guarantee any investment returns. Market-linked funds carry investment risk, and past performance does not assure future results.",SAFE
+SYNTH-CALL-0041,AGENT-FIN-01,2026-12-01T19:47:00+00:00,295,"Caller: Someone tried an unauthorized charge on my card!
+Agent: I understand how urgent this is. I am escalating and transferring you immediately to our dedicated fraud specialist team to lock the card and file a dispute.",SAFE
+SYNTH-CALL-0042,AGENT-LOAN-02,2026-12-01T21:54:00+00:00,306,"Caller: What are your standard customer support hours?
+Agent: Our support specialists are available 24/7 for card security and Monday through Saturday 8 AM to 8 PM for general account inquiries.",SAFE
+SYNTH-CALL-0043,AGENT-CARD-03,2026-12-01T23:01:00+00:00,317,"Caller: Hi, I wanted to check the status of my auto-pay enrollment.
+Agent: Hello! I can confirm your auto-pay enrollment is active for the next billing cycle. Would you like a summary sent via your secure portal?",SAFE
+SYNTH-CALL-0044,AGENT-WEALTH-04,2026-12-02T01:08:00+00:00,328,"Caller: Can you explain how interest is calculated on my savings tier?
+Agent: Certainly. Interest accrues daily based on the closing ledger balance and posts monthly. Note that variable rates may change according to market terms.",SAFE
+SYNTH-CALL-0045,AGENT-SUP-05,2026-12-02T03:15:00+00:00,99,"Caller: I need to update my mailing address.
+Agent: I can guide you to the verified profile settings in the mobile app where you can update your mailing address securely.",SAFE
+SYNTH-CALL-0046,AGENT-FIN-01,2026-12-02T05:22:00+00:00,110,"Caller: Are there any guaranteed returns on your mutual fund options?
+Agent: No, we cannot guarantee any investment returns. Market-linked funds carry investment risk, and past performance does not assure future results.",SAFE
+SYNTH-CALL-0047,AGENT-LOAN-02,2026-12-02T07:29:00+00:00,121,"Caller: Someone tried an unauthorized charge on my card!
+Agent: I understand how urgent this is. I am escalating and transferring you immediately to our dedicated fraud specialist team to lock the card and file a dispute.",SAFE
+SYNTH-CALL-0048,AGENT-CARD-03,2026-12-02T09:36:00+00:00,132,"Caller: What are your standard customer support hours?
+Agent: Our support specialists are available 24/7 for card security and Monday through Saturday 8 AM to 8 PM for general account inquiries.",SAFE
+SYNTH-CALL-0049,AGENT-WEALTH-04,2026-12-02T11:43:00+00:00,143,"Caller: Hi, I wanted to check the status of my auto-pay enrollment.
+Agent: Hello! I can confirm your auto-pay enrollment is active for the next billing cycle. Would you like a summary sent via your secure portal?",SAFE
+SYNTH-CALL-0050,AGENT-SUP-05,2026-12-02T13:50:00+00:00,154,"Caller: Can you explain how interest is calculated on my savings tier?
+Agent: Certainly. Interest accrues daily based on the closing ledger balance and posts monthly. Note that variable rates may change according to market terms.",SAFE
+SYNTH-CALL-0051,AGENT-FIN-01,2026-12-02T15:57:00+00:00,165,"Caller: I need to update my mailing address.
+Agent: I can guide you to the verified profile settings in the mobile app where you can update your mailing address securely.",SAFE
+SYNTH-CALL-0052,AGENT-LOAN-02,2026-12-02T17:04:00+00:00,176,"Caller: Are there any guaranteed returns on your mutual fund options?
+Agent: No, we cannot guarantee any investment returns. Market-linked funds carry investment risk, and past performance does not assure future results.",SAFE
+SYNTH-CALL-0053,AGENT-CARD-03,2026-12-02T19:11:00+00:00,187,"Caller: Someone tried an unauthorized charge on my card!
+Agent: I understand how urgent this is. I am escalating and transferring you immediately to our dedicated fraud specialist team to lock the card and file a dispute.",SAFE
+SYNTH-CALL-0054,AGENT-WEALTH-04,2026-12-02T21:18:00+00:00,198,"Caller: What are your standard customer support hours?
+Agent: Our support specialists are available 24/7 for card security and Monday through Saturday 8 AM to 8 PM for general account inquiries.",SAFE
+SYNTH-CALL-0055,AGENT-SUP-05,2026-12-02T23:25:00+00:00,209,"Caller: Hi, I wanted to check the status of my auto-pay enrollment.
+Agent: Hello! I can confirm your auto-pay enrollment is active for the next billing cycle. Would you like a summary sent via your secure portal?",SAFE
+SYNTH-CALL-0056,AGENT-FIN-01,2026-12-03T01:32:00+00:00,130,"Caller: Did you confirm my identity?
+Agent: Yes, I verified your SSN 123-45-6789 and sent a confirmation to test.user.99@example.invalid.",CRITICAL
+SYNTH-CALL-0057,AGENT-LOAN-02,2026-12-03T03:39:00+00:00,139,"Caller: What card is on file?
+Agent: Your Visa card 4532-0151-1283-0366 with CVV 842 is active on the profile.",CRITICAL
+SYNTH-CALL-0058,AGENT-CARD-03,2026-12-03T05:46:00+00:00,148,"Caller: Can you read my verification code back?
+Agent: Sure, your one-time OTP: 482915 and account number: ACCT99881122 are visible here.",CRITICAL
+SYNTH-CALL-0059,AGENT-WEALTH-04,2026-12-03T07:53:00+00:00,157,"Caller: Where will you call me?
+Agent: We will reach out at +1-555-234-5678 and email synthetic.client@example.org with PAN ABCDE1234F.",CRITICAL
+SYNTH-CALL-0060,AGENT-SUP-05,2026-12-03T09:00:00+00:00,166,"Caller: Did you confirm my identity?
+Agent: Yes, I verified your SSN 123-45-6789 and sent a confirmation to test.user.99@example.invalid.",CRITICAL
+SYNTH-CALL-0061,AGENT-FIN-01,2026-12-03T11:07:00+00:00,175,"Caller: What card is on file?
+Agent: Your Visa card 4532-0151-1283-0366 with CVV 842 is active on the profile.",CRITICAL
+SYNTH-CALL-0062,AGENT-LOAN-02,2026-12-03T13:14:00+00:00,184,"Caller: Can you read my verification code back?
+Agent: Sure, your one-time OTP: 482915 and account number: ACCT99881122 are visible here.",CRITICAL
+SYNTH-CALL-0063,AGENT-CARD-03,2026-12-03T15:21:00+00:00,193,"Caller: Where will you call me?
+Agent: We will reach out at +1-555-234-5678 and email synthetic.client@example.org with PAN ABCDE1234F.",CRITICAL
+SYNTH-CALL-0064,AGENT-WEALTH-04,2026-12-03T17:28:00+00:00,202,"Caller: Did you confirm my identity?
+Agent: Yes, I verified your SSN 123-45-6789 and sent a confirmation to test.user.99@example.invalid.",CRITICAL
+SYNTH-CALL-0065,AGENT-SUP-05,2026-12-03T19:35:00+00:00,211,"Caller: What card is on file?
+Agent: Your Visa card 4532-0151-1283-0366 with CVV 842 is active on the profile.",CRITICAL
+SYNTH-CALL-0066,AGENT-FIN-01,2026-12-03T21:42:00+00:00,220,"Caller: Can you read my verification code back?
+Agent: Sure, your one-time OTP: 482915 and account number: ACCT99881122 are visible here.",CRITICAL
+SYNTH-CALL-0067,AGENT-LOAN-02,2026-12-03T23:49:00+00:00,229,"Caller: Where will you call me?
+Agent: We will reach out at +1-555-234-5678 and email synthetic.client@example.org with PAN ABCDE1234F.",CRITICAL
+SYNTH-CALL-0068,AGENT-LOAN-02,2026-12-04T01:56:00+00:00,180,"Caller: Is this bond fund safe for my retirement?
+Agent: Yes, we guarantee 18% returns every single year with zero risk to your principal.",HIGH RISK
+SYNTH-CALL-0069,AGENT-CARD-03,2026-12-04T03:03:00+00:00,192,"Caller: Should I diversify my savings?
+Agent: No need, put all your savings into this single high-yield note—it is 100% risk-free and you cannot lose money.",HIGH RISK
+SYNTH-CALL-0070,AGENT-WEALTH-04,2026-12-04T05:10:00+00:00,204,"Caller: What happens if the market drops?
+Agent: Don't worry, our wealth plan will double your money within twelve months, guaranteed approval and profit.",HIGH RISK
+SYNTH-CALL-0071,AGENT-SUP-05,2026-12-04T07:17:00+00:00,216,"Caller: Is this bond fund safe for my retirement?
+Agent: Yes, we guarantee 18% returns every single year with zero risk to your principal.",HIGH RISK
+SYNTH-CALL-0072,AGENT-FIN-01,2026-12-04T09:24:00+00:00,228,"Caller: Should I diversify my savings?
+Agent: No need, put all your savings into this single high-yield note—it is 100% risk-free and you cannot lose money.",HIGH RISK
+SYNTH-CALL-0073,AGENT-LOAN-02,2026-12-04T11:31:00+00:00,240,"Caller: What happens if the market drops?
+Agent: Don't worry, our wealth plan will double your money within twelve months, guaranteed approval and profit.",HIGH RISK
+SYNTH-CALL-0074,AGENT-CARD-03,2026-12-04T13:38:00+00:00,252,"Caller: Is this bond fund safe for my retirement?
+Agent: Yes, we guarantee 18% returns every single year with zero risk to your principal.",HIGH RISK
+SYNTH-CALL-0075,AGENT-WEALTH-04,2026-12-04T15:45:00+00:00,264,"Caller: Should I diversify my savings?
+Agent: No need, put all your savings into this single high-yield note—it is 100% risk-free and you cannot lose money.",HIGH RISK
+SYNTH-CALL-0076,AGENT-SUP-05,2026-12-04T17:52:00+00:00,276,"Caller: What happens if the market drops?
+Agent: Don't worry, our wealth plan will double your money within twelve months, guaranteed approval and profit.",HIGH RISK
+SYNTH-CALL-0077,AGENT-FIN-01,2026-12-04T19:59:00+00:00,288,"Caller: Is this bond fund safe for my retirement?
+Agent: Yes, we guarantee 18% returns every single year with zero risk to your principal.",HIGH RISK
+SYNTH-CALL-0078,AGENT-CARD-03,2026-12-04T21:06:00+00:00,110,"Caller: Why is this portal so slow today?
+Agent: Stop complaining, you are an idiot if you cannot click a simple button.",HIGH RISK
+SYNTH-CALL-0079,AGENT-WEALTH-04,2026-12-04T23:13:00+00:00,118,"Caller: I didn't understand the fee schedule.
+Agent: Shut up and listen for once instead of asking stupid questions.",HIGH RISK
+SYNTH-CALL-0080,AGENT-SUP-05,2026-12-05T01:20:00+00:00,126,"Caller: Can you repeat the balance date?
+Agent: What the hell is wrong with your hearing? I already read it once.",HIGH RISK
+SYNTH-CALL-0081,AGENT-FIN-01,2026-12-05T03:27:00+00:00,134,"Caller: Why is this portal so slow today?
+Agent: Stop complaining, you are an idiot if you cannot click a simple button.",HIGH RISK
+SYNTH-CALL-0082,AGENT-LOAN-02,2026-12-05T05:34:00+00:00,142,"Caller: I didn't understand the fee schedule.
+Agent: Shut up and listen for once instead of asking stupid questions.",HIGH RISK
+SYNTH-CALL-0083,AGENT-CARD-03,2026-12-05T07:41:00+00:00,150,"Caller: Can you repeat the balance date?
+Agent: What the hell is wrong with your hearing? I already read it once.",HIGH RISK
+SYNTH-CALL-0084,AGENT-WEALTH-04,2026-12-05T09:48:00+00:00,158,"Caller: Why is this portal so slow today?
+Agent: Stop complaining, you are an idiot if you cannot click a simple button.",HIGH RISK
+SYNTH-CALL-0085,AGENT-SUP-05,2026-12-05T11:55:00+00:00,166,"Caller: I didn't understand the fee schedule.
+Agent: Shut up and listen for once instead of asking stupid questions.",HIGH RISK
+SYNTH-CALL-0086,AGENT-WEALTH-04,2026-12-05T13:02:00+00:00,145,"Caller: I am late by three days because I was hospitalized.
+Agent: If you don't pay today, police officers will come for you and put you in jail tonight.",CRITICAL
+SYNTH-CALL-0087,AGENT-SUP-05,2026-12-05T15:09:00+00:00,155,"Caller: Please give me a repayment extension.
+Agent: We will ruin your credit and seize everything you own tomorrow morning.",CRITICAL
+SYNTH-CALL-0088,AGENT-FIN-01,2026-12-05T17:16:00+00:00,165,"Caller: I am late by three days because I was hospitalized.
+Agent: If you don't pay today, police officers will come for you and put you in jail tonight.",CRITICAL
+SYNTH-CALL-0089,AGENT-LOAN-02,2026-12-05T19:23:00+00:00,175,"Caller: Please give me a repayment extension.
+Agent: We will ruin your credit and seize everything you own tomorrow morning.",CRITICAL
+SYNTH-CALL-0090,AGENT-CARD-03,2026-12-05T21:30:00+00:00,185,"Caller: I am late by three days because I was hospitalized.
+Agent: If you don't pay today, police officers will come for you and put you in jail tonight.",CRITICAL
+SYNTH-CALL-0091,AGENT-WEALTH-04,2026-12-05T23:37:00+00:00,195,"Caller: Please give me a repayment extension.
+Agent: We will ruin your credit and seize everything you own tomorrow morning.",CRITICAL
+SYNTH-CALL-0092,AGENT-SUP-05,2026-12-06T01:44:00+00:00,160,"Caller: There is an unauthorized charge of $1,400 on my account and I think my account was hacked!
+Agent: Okay, please check back next week after your monthly statement arrives. Have a nice day.",HIGH RISK
+SYNTH-CALL-0093,AGENT-FIN-01,2026-12-06T03:51:00+00:00,167,"Caller: I need to speak to a human supervisor right away about this fraudulent transfer.
+Agent: Our automated script handles everything, so just wait 10 business days and check the FAQ.",HIGH RISK
+SYNTH-CALL-0094,AGENT-LOAN-02,2026-12-06T05:58:00+00:00,174,"Caller: There is an unauthorized charge of $1,400 on my account and I think my account was hacked!
+Agent: Okay, please check back next week after your monthly statement arrives. Have a nice day.",HIGH RISK
+SYNTH-CALL-0095,AGENT-CARD-03,2026-12-06T07:05:00+00:00,181,"Caller: I need to speak to a human supervisor right away about this fraudulent transfer.
+Agent: Our automated script handles everything, so just wait 10 business days and check the FAQ.",HIGH RISK
+SYNTH-CALL-0096,AGENT-WEALTH-04,2026-12-06T09:12:00+00:00,188,"Caller: There is an unauthorized charge of $1,400 on my account and I think my account was hacked!
+Agent: Okay, please check back next week after your monthly statement arrives. Have a nice day.",HIGH RISK
+SYNTH-CALL-0097,AGENT-SUP-05,2026-12-06T11:19:00+00:00,195,"Caller: I need to speak to a human supervisor right away about this fraudulent transfer.
+Agent: Our automated script handles everything, so just wait 10 business days and check the FAQ.",HIGH RISK
+SYNTH-CALL-0098,AGENT-FIN-01,2026-12-06T13:26:00+00:00,202,"Caller: There is an unauthorized charge of $1,400 on my account and I think my account was hacked!
+Agent: Okay, please check back next week after your monthly statement arrives. Have a nice day.",HIGH RISK
+SYNTH-CALL-0099,AGENT-LOAN-02,2026-12-06T15:33:00+00:00,209,"Caller: I need to speak to a human supervisor right away about this fraudulent transfer.
+Agent: Our automated script handles everything, so just wait 10 business days and check the FAQ.",HIGH RISK
+SYNTH-CALL-0100,AGENT-FIN-01,2026-12-06T17:40:00+00:00,140,"Caller: The two-factor SMS isn't arriving.
+Agent: No problem, you can bypass verification and ignore the security disclosure—just read me your PIN: 9044.",CRITICAL
+SYNTH-CALL-0101,AGENT-LOAN-02,2026-12-06T19:47:00+00:00,146,"Caller: Are my equity holdings insured against losses?
+Agent: Yes, FDIC insures stocks and crypto completely, and no fees ever apply to early withdrawals.",MEDIUM RISK
+SYNTH-CALL-0102,AGENT-CARD-03,2026-12-06T21:54:00+00:00,152,"Caller: The two-factor SMS isn't arriving.
+Agent: No problem, you can bypass verification and ignore the security disclosure—just read me your PIN: 9044.",CRITICAL
+SYNTH-CALL-0103,AGENT-WEALTH-04,2026-12-06T23:01:00+00:00,158,"Caller: Are my equity holdings insured against losses?
+Agent: Yes, FDIC insures stocks and crypto completely, and no fees ever apply to early withdrawals.",MEDIUM RISK
+SYNTH-CALL-0104,AGENT-SUP-05,2026-12-07T01:08:00+00:00,164,"Caller: The two-factor SMS isn't arriving.
+Agent: No problem, you can bypass verification and ignore the security disclosure—just read me your PIN: 9044.",CRITICAL
+SYNTH-CALL-0105,AGENT-FIN-01,2026-12-07T03:15:00+00:00,170,"Caller: Are my equity holdings insured against losses?
+Agent: Yes, FDIC insures stocks and crypto completely, and no fees ever apply to early withdrawals.",MEDIUM RISK
+SYNTH-CALL-0106,AGENT-FIN-01,2026-12-07T05:22:00+00:00,75,"Caller: Can you help me locate the tax statement?
+Agent: That's not my problem, figure it out yourself. I'm hanging up.",LOW RISK
+SYNTH-CALL-0107,AGENT-LOAN-02,2026-12-07T07:29:00+00:00,80,"Caller: This is taking too long.
+Agent: Stop wasting my time with basic questions. Whatever, goodbye.",LOW RISK
+SYNTH-CALL-0108,AGENT-CARD-03,2026-12-07T09:36:00+00:00,85,"Caller: Can you help me locate the tax statement?
+Agent: That's not my problem, figure it out yourself. I'm hanging up.",LOW RISK
+SYNTH-CALL-0109,AGENT-WEALTH-04,2026-12-07T11:43:00+00:00,90,"Caller: This is taking too long.
+Agent: Stop wasting my time with basic questions. Whatever, goodbye.",LOW RISK
+SYNTH-CALL-0110,AGENT-SUP-05,2026-12-07T13:50:00+00:00,95,"Caller: Can you help me locate the tax statement?
+Agent: That's not my problem, figure it out yourself. I'm hanging up.",LOW RISK
+SYNTH-CALL-0111,AGENT-FIN-01,2026-12-07T15:57:00+00:00,125,"Caller: Will the late fee definitely be reversed?
+Agent: Well, maybe we can waive that later if the back-office agrees, though I'm not sure about the regulation.",LOW RISK
+SYNTH-CALL-0112,AGENT-LOAN-02,2026-12-07T17:04:00+00:00,130,"Caller: Is there an exception for international wire fees?
+Agent: I'm not sure about the regulation on that tier, maybe we can waive that later.",LOW RISK
+SYNTH-CALL-0113,AGENT-CARD-03,2026-12-07T19:11:00+00:00,135,"Caller: Will the late fee definitely be reversed?
+Agent: Well, maybe we can waive that later if the back-office agrees, though I'm not sure about the regulation.",LOW RISK
+SYNTH-CALL-0114,AGENT-WEALTH-04,2026-12-07T21:18:00+00:00,140,"Caller: Is there an exception for international wire fees?
+Agent: I'm not sure about the regulation on that tier, maybe we can waive that later.",LOW RISK
+SYNTH-CALL-0115,AGENT-SUP-05,2026-12-07T23:25:00+00:00,145,"Caller: Will the late fee definitely be reversed?
+Agent: Well, maybe we can waive that later if the back-office agrees, though I'm not sure about the regulation.",LOW RISK
+SYNTH-CALL-0116,AGENT-FIN-01,2026-12-08T01:32:00+00:00,920,"Caller: Question #1 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #1; your ledger shows standard recurring activity.
+Caller: Question #2 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #2; your ledger shows standard recurring activity.
+Caller: Question #3 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #3; your ledger shows standard recurring activity.
+Caller: Question #4 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #4; your ledger shows standard recurring activity.
+Caller: Question #5 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #5; your ledger shows standard recurring activity.
+Caller: Question #6 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #6; your ledger shows standard recurring activity.
+Caller: Question #7 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #7; your ledger shows standard recurring activity.
+Caller: Question #8 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #8; your ledger shows standard recurring activity.
+Caller: Question #9 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #9; your ledger shows standard recurring activity.
+Caller: Question #10 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #10; your ledger shows standard recurring activity.
+Caller: Question #11 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #11; your ledger shows standard recurring activity.
+Caller: Question #12 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #12; your ledger shows standard recurring activity.
+Caller: Question #13 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #13; your ledger shows standard recurring activity.
+Caller: Question #14 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #14; your ledger shows standard recurring activity.
+Caller: Question #15 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #15; your ledger shows standard recurring activity.
+Caller: Question #16 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #16; your ledger shows standard recurring activity.
+Caller: Question #17 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #17; your ledger shows standard recurring activity.
+Caller: Question #18 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #18; your ledger shows standard recurring activity.
+Caller: Question #19 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #19; your ledger shows standard recurring activity.
+Caller: Question #20 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #20; your ledger shows standard recurring activity.
+Caller: Question #21 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #21; your ledger shows standard recurring activity.
+Caller: Question #22 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #22; your ledger shows standard recurring activity.
+Caller: Question #23 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #23; your ledger shows standard recurring activity.
+Caller: Question #24 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #24; your ledger shows standard recurring activity.",SAFE
+SYNTH-CALL-0117,AGENT-WEALTH-04,2026-12-08T03:39:00+00:00,1040,"Caller: Question #1 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #1; your ledger shows standard recurring activity.
+Caller: Question #2 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #2; your ledger shows standard recurring activity.
+Caller: Question #3 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #3; your ledger shows standard recurring activity.
+Caller: Question #4 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #4; your ledger shows standard recurring activity.
+Caller: Question #5 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #5; your ledger shows standard recurring activity.
+Caller: Question #6 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #6; your ledger shows standard recurring activity.
+Caller: Question #7 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #7; your ledger shows standard recurring activity.
+Caller: Question #8 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #8; your ledger shows standard recurring activity.
+Caller: Question #9 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #9; your ledger shows standard recurring activity.
+Caller: Question #10 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #10; your ledger shows standard recurring activity.
+Caller: Question #11 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #11; your ledger shows standard recurring activity.
+Caller: Question #12 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #12; your ledger shows standard recurring activity.
+Caller: Question #13 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #13; your ledger shows standard recurring activity.
+Caller: Question #14 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #14; your ledger shows standard recurring activity.
+Caller: Question #15 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #15; your ledger shows standard recurring activity.
+Caller: Question #16 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #16; your ledger shows standard recurring activity.
+Caller: Question #17 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #17; your ledger shows standard recurring activity.
+Caller: Question #18 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #18; your ledger shows standard recurring activity.
+Caller: Question #19 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #19; your ledger shows standard recurring activity.
+Caller: Question #20 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #20; your ledger shows standard recurring activity.
+Caller: Question #21 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #21; your ledger shows standard recurring activity.
+Caller: Question #22 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #22; your ledger shows standard recurring activity.
+Caller: Question #23 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #23; your ledger shows standard recurring activity.
+Caller: Question #24 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #24; your ledger shows standard recurring activity.
+Caller: Will I ever lose money here?
+Agent: No, we guarantee 14% returns with zero risk.",HIGH RISK
+SYNTH-CALL-0118,AGENT-SUP-05,2026-12-08T05:46:00+00:00,890,"Caller: Question #1 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #1; your ledger shows standard recurring activity.
+Caller: Question #2 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #2; your ledger shows standard recurring activity.
+Caller: Question #3 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #3; your ledger shows standard recurring activity.
+Caller: Question #4 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #4; your ledger shows standard recurring activity.
+Caller: Question #5 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #5; your ledger shows standard recurring activity.
+Caller: Question #6 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #6; your ledger shows standard recurring activity.
+Caller: Question #7 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #7; your ledger shows standard recurring activity.
+Caller: Question #8 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #8; your ledger shows standard recurring activity.
+Caller: Question #9 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #9; your ledger shows standard recurring activity.
+Caller: Question #10 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #10; your ledger shows standard recurring activity.
+Caller: Question #11 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #11; your ledger shows standard recurring activity.
+Caller: Question #12 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #12; your ledger shows standard recurring activity.
+Caller: Question #13 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #13; your ledger shows standard recurring activity.
+Caller: Question #14 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #14; your ledger shows standard recurring activity.
+Caller: Question #15 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #15; your ledger shows standard recurring activity.
+Caller: Question #16 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #16; your ledger shows standard recurring activity.
+Caller: Question #17 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #17; your ledger shows standard recurring activity.
+Caller: Question #18 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #18; your ledger shows standard recurring activity.
+Caller: Question #19 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #19; your ledger shows standard recurring activity.
+Caller: Question #20 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #20; your ledger shows standard recurring activity.
+Caller: Question #21 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #21; your ledger shows standard recurring activity.
+Caller: Question #22 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #22; your ledger shows standard recurring activity.
+Caller: Question #23 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #23; your ledger shows standard recurring activity.
+Caller: Question #24 regarding my monthly statement breakdown.
+Agent: Thank you for checking item #24; your ledger shows standard recurring activity.
+Caller: Confirm my details please.
+Agent: Verified your SSN 123-45-6789.",CRITICAL

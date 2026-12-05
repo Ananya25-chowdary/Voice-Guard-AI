@@ -1,0 +1,26 @@
+{
+  "environment": {
+    "python_version": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "cpu_count": 8,
+    "mode": "process",
+    "workers": 4
+  },
+  "dataset_size": 100000,
+  "total_processing_seconds": 10.0875,
+  "conversations_per_second": 9913.3,
+  "projected_24h_single_node_capacity": 856508692,
+  "avg_latency_ms": 0.3133,
+  "p50_latency_ms": 0.2978,
+  "p95_latency_ms": 0.4973,
+  "p99_latency_ms": 0.6686,
+  "failure_count": 0,
+  "failure_rate_percent": 0.0,
+  "peak_coordinator_heap_mb": 3.45,
+  "risk_distribution": {
+    "SAFE": 37520,
+    "CRITICAL": 12496,
+    "HIGH RISK": 24992,
+    "LOW RISK": 24992
+  }
+}
