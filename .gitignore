@@ -1,2 +1,18 @@
-# Created by pytest automatically.
-*
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite3
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
